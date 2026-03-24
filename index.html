@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saatvik Cheruku | Data Science Portfolio</title>
+    <meta name="description" content="Portfolio of Saatvik Cheruku, Data Science Student and ML Enthusiast.">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Background Blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">SC<span class="accent">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-padding">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Currently Building: <a href="https://github.com/Saatvik-Cheruku" target="_blank">StressLens AI</a>
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Saatvik Cheruku</span>
+            </h1>
+            <h2 class="hero-subtitle">
+                <span class="typing-text">Data Science Student | ML Enthusiast</span>
+            </h2>
+            <p class="hero-desc">
+                Turning raw data into real-world impact, one model at a time.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+                <a href="https://drive.google.com/file/d/1XbnqzblOPzM2HJPuVoNgxMb5CmpAOMqV/view" target="_blank" class="btn btn-secondary" style="border-color: var(--accent-blue); color: var(--accent-blue);"><i class="fas fa-file-pdf"></i> Resume</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="img-container">
+                <img src="assets/Portfolio%20Photo.png" alt="Saatvik Cheruku" id="profile-img">
+                <div class="glow-ring"></div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="section-header">
+            <h2 class="section-title">About <span class="accent">Me</span></h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-text scroll-reveal">
+                <p>Hello! I'm an enthusiastic Computer Science student at Lovely Professional University, deeply passionate about Data Science, Machine Learning, and Analytics. I love finding patterns in data, building predictive models, and turning complex datasets into meaningful insights.</p>
+                <p>With hands-on experience in Python, ML frameworks, and data visualization tools, paired with a strong foundation in DSA and OOP, I'm driven to build data-powered solutions that make a real difference.</p>
+                <p>Currently, I'm developing <strong>StressLens</strong> — an AI-powered, wearable-free stress detection platform that uses behavioral data analysis to proactively support mental health.</p>
+            </div>
+            <div class="about-stats scroll-reveal">
+                <div class="stat-card">
+                    <h3 class="counter" data-target="7">0</h3><span>.05</span>
+                    <p>Current CGPA</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="10">0</h3><span>+</span>
+                    <p>Certifications</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="3">0</h3><span>+</span>
+                    <p>Major Projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding bg-alt">
+        <div class="section-header">
+            <h2 class="section-title">The <span class="accent">Arsenal</span></h2>
+            <div class="title-line"></div>
+        </div>
+        
+        <div class="skills-container scroll-reveal">
+            <!-- Data Science -->
+            <div class="skill-category featured-category">
+                <div class="category-header">
+                    <i class="fas fa-network-wired accent"></i>
+                    <h3>Data Science & ML</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>pandas</span><span>NumPy</span><span>Scikit-learn</span>
+                    <span>Machine Learning</span><span>Data Analysis</span>
+                    <span>Statistical Modeling</span><span>Seaborn</span>
+                    <span>Matplotlib</span>
+                </div>
+            </div>
+
+            <!-- AI & GenAI -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <i class="fas fa-robot accent"></i>
+                    <h3>AI & GenAI</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Prompt Engineering</span><span>ChatGPT</span>
+                    <span>Generative AI</span><span>LLMs</span><span>No-Code AI</span>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <i class="fas fa-code accent"></i>
+                    <h3>Languages & CS Core</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Python</span><span>C++</span><span>Java</span>
+                    <span>JavaScript</span><span>DSA</span><span>OOP</span>
+                    <span>Operating Systems</span>
+                </div>
+            </div>
+
+            <!-- Tools & Web -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <i class="fas fa-tools accent"></i>
+                    <h3>Tools & Frontend</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Git & GitHub</span><span>Jupyter</span><span>React.js</span>
+                    <span>HTML/CSS</span><span>Oracle Cloud</span><span>Ubuntu</span>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <i class="fas fa-users-cog accent"></i>
+                    <h3>Soft Skills</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Analytical Thinking</span><span>Problem Solving</span><span>Attention to Detail</span>
+                    <span>Self-Learning & Initiative</span><span>Adaptability</span><span>Creative Thinking</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="section-header">
+            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            <div class="title-line"></div>
+            <p style="margin-top: 15px;"><a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank" class="accent" style="text-decoration: underline;"><i class="fas fa-external-link-alt"></i> Explore Source Files in Drive</a></p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Ongoing</span>
+                        <div class="project-links">
+                            <a href="https://github.com/Saatvik-Cheruku" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">StressLens AI</h3>
+                    <p class="project-desc">
+                        A wearable-free stress risk detection web app analyzing multimodal behavioral signals (facial expressions, voice, typing patterns). Computes real-time Stress Risk Index using ML models against personal baselines. Features an LLM-powered mental health assistant.
+                    </p>
+                    <div class="project-tech">
+                        <span>React.js</span><span>Python (FastAPI)</span><span>ML</span><span>Behavioral Analysis</span><span>LLM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://github.com/Saatvik-Cheruku/automated-deadlock-detector" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AI Deadlock Detection</h3>
+                    <p class="project-desc">
+                        Python-based machine learning web application to proactively detect system deadlocks. Implements a Flask backend utilizing pre-trained ML models on system performance metrics.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Flask</span><span>Machine Learning</span><span>OS Concepts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fas fa-chart-line"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Environment Agency Prosecutions EDA</h3>
+                    <p class="project-desc">
+                        An Exploratory Data Analysis project analyzing prosecution trends, industry distributions, and verdicts. Involves extensive data cleaning and statistical visualization.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Pandas</span><span>Seaborn</span><span>Matplotlib</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fas fa-brain"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Crash Risk Prediction Modeling</h3>
+                    <p class="project-desc">
+                        A machine learning project focused on predictive modeling to forecast system or traffic crashes using comprehensive datasets and classification algorithms.
+                    </p>
+                    <div class="project-tech">
+                        <span>Jupyter Notebook</span><span>Scikit-Learn</span><span>Predictive Modeling</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fas fa-chart-pie"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Business Intelligence Dashboard</h3>
+                    <p class="project-desc">
+                        An interactive Power BI data visualization and analytics dashboard created to monitor key performance indicators (KPIs) and derive contextual business insights.
+                    </p>
+                    <div class="project-tech">
+                        <span>Power BI</span><span>DAX</span><span>Data Visualization</span><span>Analytics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fas fa-database"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Statistical Data Analysis</h3>
+                    <p class="project-desc">
+                        An academic data analysis project for Continuous Assessment 1, focusing on advanced data preprocessing, exploratory data analysis, and basic statistical hypothesis testing.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Jupyter</span><span>NumPy</span><span>Statistics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fab fa-java"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">8-Puzzle Game</h3>
+                    <p class="project-desc">
+                        A Java Swing-based dynamic sliding puzzle game featuring an intelligent hint system based on Manhattan distance and solvability verification utilizing inversion counts.
+                    </p>
+                    <div class="project-tech">
+                        <span>Java</span><span>Swing</span><span>Algorithms</span><span>GUI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8 -->
+            <div class="project-card scroll-reveal">
+                <div class="project-content">
+                    <div class="project-header">
+                        <span class="project-status">Completed</span>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Cafe Menu UI</h3>
+                    <p class="project-desc">
+                        An interactive HTML/CSS web page for a coffee cafe featuring table reservation functions and a smooth CSS-enhanced UI. Built as a foundational web development project.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>UI Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section-padding bg-alt">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="accent">Education</span></h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="timeline-container scroll-reveal">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Aug 2023 - Present</span>
+                    <h3>B.Tech Computer Science & Engineering</h3>
+                    <h4>Lovely Professional University</h4>
+                    <p>Current CGPA: 7.05. Focused on Core Computer Science, DSA, and Data Science.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2022 - 2023</span>
+                    <h3>Intermediate (Class XII)</h3>
+                    <h4>Sri Chaitanya Junior College, Hyderabad</h4>
+                    <p>Percentage: 94.60%. Solidified foundational sciences and mathematics.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item highlight">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2020 - 2021</span>
+                    <h3>Matriculation (Class X)</h3>
+                    <h4>Johnson Grammar School, Hyderabad</h4>
+                    <p>CGPA: 10. Excelled academically across all disciplines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section -->
+    <section id="training" class="training section-padding">
+        <div class="section-header">
+            <h2 class="section-title">Professional <span class="accent">Training</span></h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="timeline-container scroll-reveal">
+            <div class="timeline-item highlight">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Jun 2025 - Jul 2025</span>
+                    <h3>Mastering Java for App Dev</h3>
+                    <h4>LPU HRDC (Grade A)</h4>
+                    <p>Core Java OOP principles, Java Swing desktop apps, event-driven programming, modular code architecture.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Jul 2024 - Aug 2024</span>
+                    <h3>Data Science Trainee ⭐</h3>
+                    <h4>1Stop | E-Cell IIT Roorkee</h4>
+                    <p>End-to-end data science workflow — data collection, cleaning, EDA with pandas/NumPy/Seaborn, building and evaluating ML models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications section-padding">
+        <div class="section-header">
+            <h2 class="section-title">Licenses & <span class="accent">Certifications</span></h2>
+            <div class="title-line"></div>
+            <p style="margin-top: 15px;"><a href="https://drive.google.com/drive/folders/1vW76efPapEzTV2wLni5vm2k9bnPY05Kb" target="_blank" class="accent" style="text-decoration: underline;"><i class="fas fa-external-link-alt"></i> View All Certificates in Drive</a></p>
+        </div>
+
+        <div class="cert-tabs">
+            <button class="tab-btn active" data-tab="data">Data Science & AI</button>
+            <button class="tab-btn" data-tab="dev">Development</button>
+        </div>
+
+        <div class="cert-grid scroll-reveal active" id="data">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-database"></i></div>
+                <h4>Oracle Cloud Infrastructure 2025 Data Science Prof.</h4>
+                <p class="issuer">Oracle | Sep 2025</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+                <h4>Social Networks</h4>
+                <p class="issuer">NPTEL / IIT Madras | 2025</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-brain"></i></div>
+                <h4>ChatGPT-4 Prompt Engineering & GenAI</h4>
+                <p class="issuer">Infosys Springboard | Aug 2025</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                <h4>Master Generative AI & Tools</h4>
+                <p class="issuer">Udemy | Sep 2025</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-sitemap"></i></div>
+                <h4>Data Structures and Algorithms</h4>
+                <p class="issuer">iamneo / LPU | Dec 2024</p>
+            </div>
+        </div>
+
+        <div class="cert-grid scroll-reveal" id="dev" style="display: none;">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                <h4>Responsive Web Design</h4>
+                <p class="issuer">freeCodeCamp | Oct 2023</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fab fa-react"></i></div>
+                <h4>Frontend Web Dev (React & JS)</h4>
+                <p class="issuer">DevTown / AWS Builders | Mar 2024</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fab fa-java"></i></div>
+                <h4>Object Oriented Programming</h4>
+                <p class="issuer">iamneo / LPU | Dec 2024</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-coffee"></i></div>
+                <h4>Java Programming</h4>
+                <p class="issuer">iamneo / LPU | May 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section-padding bg-alt">
+        <div class="section-header">
+            <h2 class="section-title">Milestones & <span class="accent">Achievements</span></h2>
+            <div class="title-line"></div>
+        </div>
+        
+        <div class="achievements-list scroll-reveal">
+            <div class="achievement-item">
+                <i class="fas fa-trophy accent"></i>
+                <div class="ach-text">
+                    <h4>Tech Savishkaar 4.0 Hackathon</h4>
+                    <p>Participated in inter-college tech fest organized by Vasavi College of Engineering (2025).</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <i class="fas fa-medal accent"></i>
+                <div class="ach-text">
+                    <h4>BinaryBlitz Web Hackathon</h4>
+                    <p>Demonstrated exceptional web development and problem-solving skills (CodingNinjas, Mar 2024).</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <i class="fas fa-star accent"></i>
+                <div class="ach-text">
+                    <h4>NSTSE National Rank #2</h4>
+                    <p>Secured 2nd position nationally in National Science Talent Search Exam (Jan 2016).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="section-header">
+            <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+            <div class="title-line"></div>
+            <p class="contact-subtitle">Open to opportunities, collaborations, and conversations about data.</p>
+        </div>
+
+        <div class="contact-content scroll-reveal">
+            <!-- Contact Info -->
+            <div class="contact-cards">
+                <a href="mailto:saatvikcheruku@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>saatvikcheruku@gmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/saatvik-cheruku-14b615297/" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Connect professionally</p>
+                </a>
+                <a href="https://github.com/Saatvik-Cheruku" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>Explore my code</p>
+                </a>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Hyderabad, India</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message successfully sent! (Note: backend integration pending)');">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Hello Saatvik, I would like to interact..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top: 10px; width: 100%;">Send Message <i class="fas fa-paper-plane" style="margin-left:5px;"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Saatvik Cheruku. Crafted with data & code.</p>
+        </div>
+    </footer>
+
+    <!-- Particles.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
